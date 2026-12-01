@@ -1,0 +1,51 @@
+{
+  "request": {
+    "events": [
+      {
+        "type": "receipt",
+        "id": "r1",
+        "units": 3,
+        "unit_cents": 100
+      },
+      {
+        "type": "receipt",
+        "id": "r2",
+        "units": 5,
+        "unit_cents": 120
+      },
+      {
+        "type": "issue",
+        "id": "out",
+        "units": 4
+      },
+      {
+        "type": "issue",
+        "id": "fail",
+        "units": 7
+      }
+    ]
+  },
+  "result": {
+    "issued_cost_cents": 420,
+    "closing_value_cents": 480,
+    "closing_units": 4,
+    "layers": [
+      {
+        "id": "r2",
+        "units": 4,
+        "unit_cents": 120
+      }
+    ],
+    "issues": [
+      {
+        "id": "out",
+        "cost_cents": 420
+      },
+      {
+        "id": "fail",
+        "cost_cents": null,
+        "short_units": 3
+      }
+    ]
+  }
+}
